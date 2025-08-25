@@ -1,0 +1,173 @@
+/* 공통 유틸리티 */
+.section-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+
+/* 문의 폼 컨테이너 */
+.inquiry-form {
+  max-width: 600px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 입력 영역 */
+.inquiry-form label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.inquiry-form input,
+.inquiry-form textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+.inquiry-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* 버튼 스타일 */
+.form-button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.form-button.primary {
+  background-color: #1976d2;
+  color: white;
+}
+
+.form-button.primary:hover {
+  opacity: 0.9;
+}
+
+.form-button.cancel {
+  background-color: #eee;
+  color: #555;
+}
+
+/* 문의 페이지 레이아웃 (리스트 + 상세) */
+.inquiry-form-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+/* 컬럼 공통 */
+.inquiry-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 카테고리 선택 */
+.category-col {
+  min-width: 140px;
+}
+
+.category-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+.category-btn:hover {
+  background: #e3f0ff;
+}
+
+/* 내용 입력 */
+.content-col {
+  flex: 2;
+  min-width: 280px;
+}
+
+/* 파일 업로드 */
+.file-col {
+  min-width: 160px;
+  max-width: 200px;
+}
+.file-upload-box {
+  border: 1px dashed #aaa;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  background: #fafbfc;
+}
+.file-upload-desc {
+  font-size: 0.9rem;
+  color: #555;
+}
+.file-upload-info {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* 안내 텍스트 */
+.guide-col {
+  min-width: 160px;
+  max-width: 200px;
+  background: #eaf4ff;
+  border-radius: 8px;
+  padding: 10px;
+}
+.guide-title {
+  font-weight: bold;
+  color: #1976d2;
+  margin-bottom: 6px;
+}
+.guide-list {
+  font-size: 0.95rem;
+  color: #333;
+  padding-left: 1rem;
+}
+
+/* 버튼 컬럼 */
+.btn-col {
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* 반응형 */
+@media (max-width: 1000px) {
+  .inquiry-form-row {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+}

@@ -1,0 +1,96 @@
+.inquiry-user-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.inquiry-user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.inquiry-user-header h2 {
+  margin: 0;
+}
+
+.write-btn {
+  padding: 8px 16px;
+  background-color: #1976d2;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.inquiry-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.inquiry-table th, .inquiry-table td {
+  border: 1px solid #eee;
+  padding: 12px;
+  text-align: center;
+}
+
+.clickable-title {
+  cursor: pointer;
+  color: #1976d2;
+  text-align: left;
+}
+
+.clickable-title:hover {
+  text-decoration: underline;
+}
+
+.reply-done {
+  color: green;
+  font-weight: 600;
+}
+
+.reply-wait {
+  color: orange;
+  font-weight: 600;
+}
+
+.status-label {
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.status-pending {
+  background-color: #fce4ec;
+  color: #c2185b;
+}
+
+.status-in_progress {
+  background-color: #fff3e0;
+  color: #f57c00;
+}
+
+.status-completed {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.pagination {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.pagination button {
+  margin: 0 4px;
+  padding: 6px 10px;
+  border: none;
+  background: #eee;
+  border-radius: 4px;
+}
+
+.pagination button.active {
+  background-color: #1976d2;
+  color: white;
+}
